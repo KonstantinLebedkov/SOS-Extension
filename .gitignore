@@ -1,0 +1,5 @@
+/build/
+/build-*.log
+/.vs/
+/.xmake/
+/vcpkg_installed/

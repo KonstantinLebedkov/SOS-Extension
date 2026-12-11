@@ -1,0 +1,8 @@
+{
+  "name": "sos-extension",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "commonlibsse-ng",
+    { "name": "spdlog", "features": ["wchar"] }
+  ]
+}
